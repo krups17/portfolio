@@ -1,5 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
-<title>Krupa Prajapati portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krupa Prajapati | Portfolio</title>
+<meta name="description" content="Krupa Prajapati builds AI agents for go-to-market teams, and beauty tech on the side. Computer Science and Business at Waterloo and Laurier.">
+<link rel="canonical" href="https://krups17.github.io/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://krups17.github.io/portfolio/">
+<meta property="og:title" content="Krupa Prajapati | Portfolio">
+<meta property="og:description" content="An interactive vanity-mirror portfolio: AI and growth engineering work, beauty tech projects and more.">
+<meta property="og:image" content="https://krups17.github.io/portfolio/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Krupa Prajapati, portfolio preview">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Krupa Prajapati">
 <meta name="claude:search" content="An interactive portfolio shaped like an arched vanity mirror with a rose-gold frame and LED glow. It opens on the owner's reflection, which fades into the mirror's interface. Round touch buttons along the bottom of the glass open work experience, beauty, business and tech side projects, extracurriculars and contact as clean expandable lists, and a light control on the base changes the glow.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -85,6 +101,8 @@ h2{font-size:min(40px,8.5cqw)}
 @media(prefers-reduced-motion:reduce){.view{animation:none}.reflect,.stage,.dock{transition:opacity .2s}.rb,.chev,.key i,.mirror,.glass{transition:none}}
 </style>
 
+</head>
+<body>
 <div class="mirror">
  <div class="glass intro-on" id="glass">
   <div class="reflect" id="reflect" role="button" tabindex="0" aria-label="Krupa's reflection. Tap to continue">
@@ -183,3 +201,5 @@ $('reflect').addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.pre
 $('stage').addEventListener('click',e=>{if(e.target.closest('.home h1')){$('glass').classList.add('intro-on');$('reflect').focus()}});
 }
 </script>
+</body>
+</html>
